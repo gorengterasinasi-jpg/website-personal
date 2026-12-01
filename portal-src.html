@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portal Karang Taruna Kelurahan Mustikajaya</title>
+<meta name="description" content="Pusat informasi dan administrasi digital Karang Taruna Kelurahan Mustikajaya, Kota Bekasi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--logo:url("LOGO_URI")}
+:root{--bg:#f6f8fc;--surface:#fff;--text:#0f172a;--muted:#64748b;--line:#e2e8f0;--blue:#1b3fb8;--blue-ink:#fff;--gold:#b7791f;--green:#047857;--orange:#b45309;--link:#1b3fb8;--shadow:0 8px 24px rgba(15,23,42,.08);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1020;--surface:#141b30;--text:#eef2ff;--muted:#a3aed0;--line:#26304f;--blue:#3b5bdb;--gold:#fbbf24;--green:#34d399;--orange:#fbbf24;--link:#9db4ff;--shadow:none;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1020;--surface:#141b30;--text:#eef2ff;--muted:#a3aed0;--line:#26304f;--blue:#3b5bdb;--gold:#fbbf24;--green:#34d399;--orange:#fbbf24;--link:#9db4ff;--shadow:none;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px);scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:400 .95rem/1.6 "Poppins",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--surface)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;height:64px}
+.logo{width:44px;height:44px;border-radius:50%;flex:none;background:var(--logo) center/cover no-repeat}
+.brand{display:flex;flex-direction:column;line-height:1.15;font-weight:700;font-size:.85rem;margin-right:auto}
+.brand b{color:var(--link);font-size:1rem}
+.brand span{color:var(--muted)}
+.burger{border:0;background:none;color:var(--text);font-size:1.7rem;line-height:1;padding:8px;cursor:pointer}
+nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:4px 18px 12px;background:var(--surface);border-bottom:1px solid var(--line)}
+nav.open{display:flex}
+nav a{padding:11px 0;text-decoration:none;font-weight:600;border-top:1px solid var(--line)}
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(160deg,#0f2a8a,#1b3fb8 55%,#3b5bdb)}
+.slide{display:none;position:relative;min-height:440px;padding:60px 0 76px}
+.slide.on{display:block}
+.slide::before{content:"";position:absolute;right:-70px;top:50%;width:340px;height:340px;transform:translateY(-50%);border-radius:50%;background:var(--logo) center/cover no-repeat;opacity:.2}
+.slide .wrap{position:relative}
+.tag{display:inline-block;padding:6px 14px;border-radius:999px;background:#2f6bff;font-size:.78rem;font-weight:600}
+.slide h1{margin:16px 0 12px;font-size:clamp(2rem,8vw,3.2rem);line-height:1.1;font-weight:800;max-width:15ch}
+.slide p{margin:0 0 26px;max-width:30rem;color:#dbe4ff}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;background:#ffd23f;color:#0f1b3d;font-weight:700;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.hero :focus-visible{outline-color:#ffd23f}
+.dots{position:absolute;bottom:22px;left:0;right:0;display:flex;gap:8px;justify-content:center}
+.dots button{width:10px;height:10px;padding:0;border:0;border-radius:6px;background:rgba(255,255,255,.45);cursor:pointer}
+.dots button.on{width:28px;background:#fff}
+main{display:grid;gap:18px;padding:22px 18px 8px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:22px}
+.gold{border:2px solid var(--gold)}
+.gold h2{color:var(--gold)}
+h2{display:flex;align-items:center;gap:10px;margin:0;font-size:1.15rem;font-weight:700}
+.head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.card h3{margin:0 0 4px;font-size:1rem}
+.card p{margin:0;color:var(--muted)}
+.card article{margin-top:16px}
+.gold h2{margin-bottom:6px}
+.pill{display:inline-block;padding:8px 18px;border:2px solid currentColor;border-radius:999px;font-weight:600;font-size:.85rem;text-decoration:none;white-space:nowrap}
+.p-blue{color:var(--link)}.p-green{color:var(--green)}.p-orange{color:var(--orange)}
+.empty{text-align:center;color:var(--muted);padding:26px 0;font-size:.9rem}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stats div{background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:18px 10px;text-align:center}
+.stats i{display:block;font-style:normal;font-size:1.6rem}
+.stats b{display:block;font-size:1.5rem}
+.stats span{font-size:.8rem;font-weight:600;color:var(--muted)}
+.ag{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.date{background:var(--blue);color:var(--blue-ink);border-radius:12px;text-align:center;padding:8px 0;line-height:1.15;font-size:.75rem;font-weight:600}
+.date b{display:block;font-size:1.5rem;font-weight:800}
+.people,.cats{list-style:none;margin:0;padding:0}
+.people li{display:flex;align-items:center;gap:14px;padding:10px 0;border-top:1px solid var(--line)}
+.av{width:44px;height:44px;border-radius:50%;background:var(--blue);color:var(--blue-ink);display:grid;place-items:center;font-weight:700;flex:none}
+.people small{display:block;color:var(--muted)}
+.cats li{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line)}
+.cats em{font-style:normal;background:var(--bg);border-radius:999px;padding:0 12px;font-size:.8rem;color:var(--muted)}
+footer{margin-top:30px;background:#0b1220;color:#cbd5e1;padding:36px 0 28px}
+footer h4{margin:22px 0 6px;color:#fff;font-size:1rem}
+footer a{display:block;padding:3px 0;text-decoration:none}
+footer :focus-visible{outline-color:#ffd23f}
+.fl{display:flex;align-items:center;gap:12px;color:#fff;font-weight:700;line-height:1.2;font-size:.9rem}
+.fl small{display:block;font-weight:600;color:#9fb0d0}
+.copy{margin-top:24px;padding-top:16px;border-top:1px solid #26304f;font-size:.8rem;color:#94a3b8}
+@media (min-width:860px){.burger{display:none}nav,nav.open{display:flex;position:static;flex-direction:row;gap:22px;padding:0;border:0;background:none}nav a{border:0;padding:0;font-size:.88rem}main{grid-template-columns:1fr 1fr}.full{grid-column:1/-1}.stats{grid-template-columns:repeat(4,1fr)}.fcols{display:grid;grid-template-columns:2fr 1fr 1.4fr;gap:30px}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <span class="logo" role="img" aria-label="Logo Karang Taruna Kelurahan Mustikajaya"></span>
+  <span class="brand"><b>KARANG TARUNA</b><span>KELURAHAN MUSTIKAJAYA</span></span>
+  <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+  <nav id="menu" aria-label="Menu utama"><a href="#pengumuman">Pengumuman</a><a href="#agenda">Agenda</a><a href="#program">Program</a><a href="#berita">Berita</a><a href="#galeri">Galeri</a><a href="#kontak">Kontak</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Sorotan">
+  <div class="slide on"><div class="wrap">
+    <span class="tag">Satu Gerakan, Satu Tujuan</span>
+    <h1>Selamat Datang di Portal Karang Taruna</h1>
+    <p>Pusat informasi dan administrasi digital Karang Taruna Kelurahan Mustikajaya, Kota Bekasi.</p>
+    <a class="btn" href="#kontak">Daftar Anggota</a>
+  </div></div>
+  <div class="slide"><div class="wrap">
+    <span class="tag">Pemuda Bergerak</span>
+    <h1>Berkarya untuk Mustikajaya</h1>
+    <p>Gotong royong, olahraga, seni, dan pelatihan: semua pemuda kelurahan punya tempat untuk ikut bergerak.</p>
+    <a class="btn" href="#program">Program Kerja</a>
+  </div></div>
+  <div class="dots"><button class="on" aria-label="Slide 1"></button><button aria-label="Slide 2"></button></div>
+</section>
+
+<main class="wrap">
+<!-- GANTI: isi pengumuman -->
+<section class="card gold full" id="pengumuman">
+  <h2><span aria-hidden="true">📢</span>Pengumuman Penting</h2>
+  <article><h3>Pendaftaran anggota baru dibuka</h3><p>Pemuda-pemudi usia 17–45 tahun dapat mendaftar lewat sekretariat atau Instagram kami.</p></article>
+  <article><h3>Rapat koordinasi pengurus</h3><p>Pembahasan rencana kerja kelurahan untuk tahun depan.</p></article>
+</section>
+
+<!-- GANTI: angka statistik -->
+<section class="stats full" aria-label="Statistik">
+  <div><i aria-hidden="true">👥</i><b>0</b><span>Anggota Terdaftar</span></div>
+  <div><i aria-hidden="true">🧑‍💼</i><b>4</b><span>Jajaran Pengurus</span></div>
+  <div><i aria-hidden="true">🗓️</i><b>0</b><span>Program Kerja</span></div>
+  <div><i aria-hidden="true">📰</i><b>0</b><span>Kabar Kegiatan</span></div>
+</section>
+
+<!-- GANTI: tanggal, judul, dan tempat agenda -->
+<section class="card" id="agenda">
+  <div class="head"><h2><span aria-hidden="true">📅</span>Agenda Terdekat</h2></div>
+  <div class="ag"><div class="date">Sab<b>12</b>Des</div><div><h3>Bakti sosial: bagi sembako untuk warga</h3><p>Kantor Kelurahan, 08.00 WIB</p></div></div>
+  <div class="ag"><div class="date">Min<b>20</b>Des</div><div><h3>Turnamen futsal antar-RW</h3><p>Lapangan kelurahan, 07.00 WIB</p></div></div>
+  <div class="ag"><div class="date">Sab<b>9</b>Jan</div><div><h3>Pelatihan digital marketing untuk UMKM</h3><p>Kantor Kelurahan, 09.00 WIB</p></div></div>
+</section>
+
+<!-- GANTI: nama-nama pengurus -->
+<section class="card" id="pengurus">
+  <div class="head"><h2><span aria-hidden="true">🧑‍💼</span>Jajaran Pengurus</h2></div>
+  <ul class="people">
+    <li><span class="av">T</span><div><b>Toni</b><small>Ketua</small></div></li>
+    <li><span class="av">W</span><div><b>Nama wakil ketua</b><small>Wakil ketua</small></div></li>
+    <li><span class="av">T</span><div><b>Tarka Wijaya</b><small>Sekretaris</small></div></li>
+    <li><span class="av">S</span><div><b>Sekar Alfitiara</b><small>Bendahara</small></div></li>
+  </ul>
+</section>
+
+<!-- GANTI: daftar program kerja -->
+<section class="card" id="program">
+  <div class="head"><h2><span aria-hidden="true">✅</span>Program Kerja Pilihan</h2></div>
+  <p class="empty">Belum ada program kerja yang diunggah.</p>
+</section>
+
+<section class="card" id="berita">
+  <div class="head"><h2><span aria-hidden="true">📰</span>Berita &amp; Kegiatan</h2><a class="pill p-orange" href="https://www.instagram.com/katarkel.mustikajaya/" target="_blank" rel="noopener noreferrer">Lihat Instagram</a></div>
+  <p class="empty">Belum ada kabar berita yang diunggah.</p>
+  <ul class="cats"><li>Kegiatan Sosial<em>0</em></li><li>Olahraga<em>0</em></li><li>Pendidikan<em>0</em></li></ul>
+</section>
+
+<section class="card" id="galeri">
+  <div class="head"><h2><span aria-hidden="true">🖼️</span>Galeri Dokumentasi</h2><a class="pill p-blue" href="https://www.instagram.com/katarkel.mustikajaya/" target="_blank" rel="noopener noreferrer">Lihat Semua</a></div>
+  <p class="empty">Belum ada media dokumentasi yang diunggah.</p>
+</section>
+
+<section class="card full" id="lokasi">
+  <div class="head"><h2><span aria-hidden="true">📍</span>Lokasi Sekretariat</h2><a class="pill p-green" href="https://www.google.com/maps/search/?api=1&amp;query=Kelurahan+Mustikajaya+Kota+Bekasi" target="_blank" rel="noopener noreferrer">Buka di Maps</a></div>
+  <p>Kelurahan Mustikajaya, Kota Bekasi, Jawa Barat.</p>
+</section>
+</main>
+
+<!-- GANTI: nomor WhatsApp dan alamat sekretariat -->
+<footer id="kontak"><div class="wrap fcols">
+  <div>
+    <div class="fl"><span class="logo" role="img" aria-label="Logo"></span><div>KARANG TARUNA<small>KELURAHAN MUSTIKAJAYA</small></div></div>
+    <p>Wadah pemuda Kelurahan Mustikajaya, Kota Bekasi. Satu gerakan, satu tujuan.</p>
+  </div>
+  <div><h4>Tautan Cepat</h4><a href="#pengumuman">Pengumuman</a><a href="#agenda">Agenda</a><a href="#program">Program Kerja</a><a href="#galeri">Galeri</a></div>
+  <div><h4>Hubungi Kami</h4><span>Kelurahan Mustikajaya, Kota Bekasi</span><span style="display:block">WhatsApp: 08xx-xxxx-xxxx</span><a href="https://www.instagram.com/katarkel.mustikajaya/" target="_blank" rel="noopener noreferrer">Instagram: @katarkel.mustikajaya</a></div>
+</div>
+<div class="wrap"><p class="copy">© 2026 Karang Taruna Kelurahan Mustikajaya. Hak cipta dilindungi.</p></div></footer>
+
+<script>
+var m=document.getElementById('menu'),b=document.querySelector('.burger');
+b.onclick=function(){b.setAttribute('aria-expanded',m.classList.toggle('open'))};
+m.onclick=function(e){if(e.target.tagName=='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false')}};
+var s=document.querySelectorAll('.slide'),d=document.querySelectorAll('.dots button'),i=0,t;
+function go(n){i=(n+s.length)%s.length;for(var k=0;k<s.length;k++){s[k].classList.toggle('on',k==i);d[k].classList.toggle('on',k==i)}}
+function play(){clearInterval(t);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)t=setInterval(function(){go(i+1)},5500)}
+for(var k=0;k<d.length;k++)(function(k){d[k].onclick=function(){go(k);play()}})(k);
+play();
+</script>
+</body>
+</html>
